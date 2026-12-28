@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/Viren070/AIOStreams/compare/apple-v0.2.0...apple-v0.2.1) (2026-12-28)
+
+
+### Bug Fixes
+
+* **apple:** keep one picture-in-picture controller per source ([b175392](https://github.com/Viren070/AIOStreams/commit/b175392801ec377ccb700cb2c397e39575f8c048))
+* **apple:** toggle playback on Apple TV's pause command ([548154e](https://github.com/Viren070/AIOStreams/commit/548154ec13d8f7723523d165913783505ecb0c99))
+
 ## [0.2.0](https://github.com/Viren070/AIOStreams/compare/apple-v0.1.0...apple-v0.2.0) (2026-12-25)
 
 
