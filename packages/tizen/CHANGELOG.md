@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.19.0](https://github.com/Viren070/AIOStreams/compare/tizen-v0.18.0...tizen-v0.19.0) (2026-12-28)
+
+
+### Features
+
+* **tizen:** fill 21:9 screens ([#2308](https://github.com/Viren070/AIOStreams/issues/2308)) ([86798ab](https://github.com/Viren070/AIOStreams/commit/86798abc312474aeac7c39553ae568d7895572fb))
+* **tizen:** find servers on the local network ([5a54724](https://github.com/Viren070/AIOStreams/commit/5a547241595f5cdb4b1ba0e9844f19e0548301e4))
+
+
+### Bug Fixes
+
+* **tizen:** apply the player's Fit, Crop and Stretch choice ([#2306](https://github.com/Viren070/AIOStreams/issues/2306)) ([1cece31](https://github.com/Viren070/AIOStreams/commit/1cece31e7c426f3847c587b1ed42a74c7563208f))
+* **tizen:** keep the native video window opaque ([#2295](https://github.com/Viren070/AIOStreams/issues/2295)) ([514670a](https://github.com/Viren070/AIOStreams/commit/514670a2b9b0acd2bf755c40b9ebea49c9cb0c9d))
+
 ## [0.18.0](https://github.com/Viren070/AIOStreams/compare/tizen-v0.17.1...tizen-v0.18.0) (2026-12-25)
 
 
