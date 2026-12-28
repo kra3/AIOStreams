@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.24.0](https://github.com/Viren070/AIOStreams/compare/android-v0.23.0...android-v0.24.0) (2026-12-28)
+
+
+### Features
+
+* **android:** find servers on the local network ([0e5b278](https://github.com/Viren070/AIOStreams/commit/0e5b2780f7d49daa2d65ba1038e44f216e7376d1))
+
+
+### Bug Fixes
+
+* **android:** find VC-1 decoders listed as video/vc1 ([#2284](https://github.com/Viren070/AIOStreams/issues/2284)) ([fe1bd3b](https://github.com/Viren070/AIOStreams/commit/fe1bd3bf3accbada1dfc9a0fbac76bd0f5a03913)), refs [#2320](https://github.com/Viren070/AIOStreams/issues/2320)
+* **android:** force the user's bold on styled subtitles with the rest of their look ([1823efa](https://github.com/Viren070/AIOStreams/commit/1823efa9ca47b776d36c883f54976dfed8bd2b86))
+
 ## [0.23.0](https://github.com/Viren070/AIOStreams/compare/android-v0.22.1...android-v0.23.0) (2026-12-25)
 
 
