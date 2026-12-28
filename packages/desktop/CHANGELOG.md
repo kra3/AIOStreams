@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.34.0](https://github.com/Viren070/AIOStreams/compare/desktop-v0.33.0...desktop-v0.34.0) (2026-12-28)
+
+
+### Features
+
+* **desktop:** find servers on the local network ([a254314](https://github.com/Viren070/AIOStreams/commit/a254314db8397a5d90ad372c8c5bffa73894bf33))
+* **desktop:** reopen the window full screen when it closed that way ([d3ca692](https://github.com/Viren070/AIOStreams/commit/d3ca692fc0baf7ae1e62dab82fc177b7af227be2)), refs [#2291](https://github.com/Viren070/AIOStreams/issues/2291)
+
 ## [0.33.0](https://github.com/Viren070/AIOStreams/compare/desktop-v0.32.1...desktop-v0.33.0) (2026-12-25)
 
 
