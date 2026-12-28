@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.19.0](https://github.com/Viren070/AIOStreams/compare/webos-v0.18.0...webos-v0.19.0) (2026-12-28)
+
+
+### Features
+
+* **webos:** find servers on the local network ([38e4037](https://github.com/Viren070/AIOStreams/commit/38e40372755dc3623aad15cbb51746d560507ee3))
+
 ## [0.18.0](https://github.com/Viren070/AIOStreams/compare/webos-v0.17.1...webos-v0.18.0) (2026-12-25)
 
 
